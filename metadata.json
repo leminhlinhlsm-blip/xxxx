@@ -1,0 +1,5 @@
+{
+  "name": "VietQR Pro Generator",
+  "description": "Ứng dụng tạo mã thanh toán VietQR nhanh chóng với MB Bank. Hỗ trợ hai số tài khoản mặc định, tùy chỉnh số tiền và nội dung chuyển khoản một cách chuyên nghiệp.",
+  "requestFramePermissions": []
+}
